@@ -1,12 +1,12 @@
 class Lumiverb < Formula
   desc "Photo and video library server: search, faces and transcripts, on your own Mac"
   homepage "https://github.com/bubbafat/lumiverb"
-  url "https://github.com/bubbafat/lumiverb/archive/refs/tags/v0.1.173.tar.gz"
-  sha256 "bf7ccf4c13ec587e36e685d3d9e40b2c8d423e9defeb760c9acfa04700284ee6"
+  url "https://github.com/bubbafat/lumiverb/archive/refs/tags/v0.1.174.tar.gz"
+  sha256 "a3ad25a65c48f6696e37eaca94d2d249ee63fa584c2611801bf08b68ec315bf0"
   license "MIT"
   head "https://github.com/bubbafat/lumiverb.git", branch: "main"
 
-  depends_on "node" => :build
+  depends_on "node@26" => :build
   depends_on "pkgconf" => :build # pyvips finds libvips with it
   depends_on "uv" => :build
   depends_on "exiftool"
