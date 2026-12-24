@@ -1,8 +1,8 @@
 class Lumiverb < Formula
   desc "Photo and video library server: search, faces and transcripts, on your own Mac"
   homepage "https://github.com/bubbafat/lumiverb"
-  url "https://github.com/bubbafat/lumiverb/archive/refs/tags/v0.1.183.tar.gz"
-  sha256 "8450b73fd1cf08afc022008143c05a4637f30e377353d14d7a69fc96520797f4"
+  url "https://github.com/bubbafat/lumiverb/archive/refs/tags/v0.1.184.tar.gz"
+  sha256 "47682fe1745443c83f6a286c395d8d65b948e9b747ce06700a2442388d3be0d5"
   license "MIT"
   head "https://github.com/bubbafat/lumiverb.git", branch: "main"
 
