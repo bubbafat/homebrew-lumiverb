@@ -112,6 +112,11 @@ class Lumiverb < Formula
   service do
     run [opt_bin/"lumiverb-server", "run", "--env", etc/"lumiverb/env"]
     keep_alive true
+    # launchd's ProcessType. With nothing said, macOS holds back a service's
+    # processor time and its disk, which keeps it to an Apple chip's few slow
+    # cores: a 21-second transcription wasn't done after 200. Lumiverb's own
+    # processing gives way to the Mac's other apps by itself (LUMIVERB_NICE).
+    process_type :interactive
     # launchd's ExitTimeOut: run stops its children one after another, each
     # given its own time (240 s at the longest; a test in lumiverb holds it).
     # launchd's default, 20 s, would kill PostgreSQL mid-shutdown.
